@@ -87,17 +87,17 @@
             // Simulasi progress bar dari 1 hingga 100
             let progress = 0;
             const progressElement = document.getElementById('progress');
-            const intervalTime = 100; // 50ms interval
+            const intervalTime = 50; // 50ms interval
             const totalDuration = 3000; // 3 detik
-            const increment = 100 / (totalDuration / intervalTime);
+            const increment = 50 / (totalDuration / intervalTime);
 
             const progressInterval = setInterval(() => {
-                if (progress < 100) {
+                if (progress < 50) {
                     progress += increment;
                     progressElement.textContent = `${Math.floor(progress)}%`;
                 } else {
                     clearInterval(progressInterval);
-                    progressElement.textContent = '100%'; // Pastikan progress mencapai 100%
+                    progressElement.textContent = '50%'; // Pastikan progress mencapai 100%
                 }
             }, intervalTime);
 
@@ -113,3 +113,4 @@
 </body>
 
 </html>
+
